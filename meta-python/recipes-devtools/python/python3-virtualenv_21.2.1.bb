@@ -17,6 +17,7 @@ DEPENDS += "\
 
 RDEPENDS:${PN} += " \
     python3-compression  \
+    python3-discovery \
     python3-distlib \
     python3-filelock \
     python3-json \
