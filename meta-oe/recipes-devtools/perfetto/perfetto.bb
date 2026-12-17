@@ -74,6 +74,8 @@ do_configure () {
     STRIP_BIN=`echo $STRIP | awk '{print $1}'`
 
     ARGS="is_debug=false "  # Tell gn to use release mode
+    # Keep generated code compatible with the configured target CPU baseline.
+    ARGS=$ARGS" enable_perfetto_x64_cpu_opt=false"
 
     if [ -z `echo ${TOOLCHAIN} | grep clang` ]; then
         ARGS=$ARGS" is_clang=false"
